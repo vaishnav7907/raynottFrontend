@@ -55,6 +55,9 @@ const Admission = () => {
         admissionData,
       );
 
+      console.log("admision",response.data.admission);
+      
+
       alert(response.data.message);
 
       // Clear the form after successful submission
